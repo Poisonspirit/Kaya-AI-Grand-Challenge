@@ -1,0 +1,19 @@
+{
+  "status": "review",
+  "codes": [
+    "confirm_coverage",
+    "verified_package"
+  ],
+  "sku": "MT-397",
+  "verify": 1,
+  "outstanding": 0,
+  "excess": 0,
+  "all_photographed": false,
+  "clear_labels": [
+    [
+      "label-01.jpg",
+      "MT-397",
+      "CT307-01"
+    ]
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "status": "verified",
+  "codes": [
+    "verified_package"
+  ],
+  "sku": "MT-300",
+  "verify": 6,
+  "outstanding": 1,
+  "excess": 0,
+  "all_photographed": true,
+  "clear_labels": [
+    [
+      "label-01.jpg",
+      "MT-300",
+      "CT210-06"
+    ],
+    [
+      "label-02.jpg",
+      "MT-300",
+      "CT210-07"
+    ],
+    [
+      "label-03.jpg",
+      "MT-300",
+      "CT210-08"
+    ],
+    [
+      "label-04.jpg",
+      "MT-300",
+      "CT210-09"
+    ],
+    [
+      "label-05.jpg",
+      "MT-300",
+      "CT210-10"
+    ],
+    [
+      "label-06.jpg",
+      "MT-300",
+      "CT210-11"
+    ],
+    [
+      "label-07.jpg",
+      "MT-300",
+      "CT210-06"
+    ]
+  ]
+}

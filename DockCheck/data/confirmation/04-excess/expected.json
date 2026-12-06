@@ -1,0 +1,24 @@
+{
+  "status": "review",
+  "codes": [
+    "excess_quantity",
+    "verified_package"
+  ],
+  "sku": "MT-383",
+  "verify": 2,
+  "outstanding": 0,
+  "excess": 1,
+  "all_photographed": true,
+  "clear_labels": [
+    [
+      "label-01.jpg",
+      "MT-383",
+      "CT293-01"
+    ],
+    [
+      "label-02.jpg",
+      "MT-383",
+      "CT293-02"
+    ]
+  ]
+}

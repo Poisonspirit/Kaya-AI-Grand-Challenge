@@ -1,0 +1,39 @@
+{
+  "status": "review",
+  "codes": [
+    "missing_or_ambiguous_label",
+    "verified_package"
+  ],
+  "sku": "MT-301",
+  "verify": 5,
+  "outstanding": 2,
+  "excess": 0,
+  "all_photographed": true,
+  "clear_labels": [
+    [
+      "label-01.jpg",
+      "MT-301",
+      "CT211-06"
+    ],
+    [
+      "label-02.jpg",
+      "MT-301",
+      "CT211-07"
+    ],
+    [
+      "label-03.jpg",
+      "MT-301",
+      "CT211-08"
+    ],
+    [
+      "label-04.jpg",
+      "MT-301",
+      "CT211-09"
+    ],
+    [
+      "label-05.jpg",
+      "MT-301",
+      "CT211-10"
+    ]
+  ]
+}

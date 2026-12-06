@@ -1,0 +1,18 @@
+{
+  "status": "review",
+  "codes": [
+    "unexpected_sku"
+  ],
+  "sku": "MT-394",
+  "verify": 0,
+  "outstanding": 1,
+  "excess": 0,
+  "all_photographed": true,
+  "clear_labels": [
+    [
+      "label-01.jpg",
+      "RX-694",
+      "CT304-01"
+    ]
+  ]
+}

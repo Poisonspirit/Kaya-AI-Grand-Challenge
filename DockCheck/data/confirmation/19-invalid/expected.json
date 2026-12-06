@@ -1,0 +1,12 @@
+{
+  "status": "input_error",
+  "codes": [
+    "inconsistent_records"
+  ],
+  "sku": "MT-398",
+  "verify": 0,
+  "outstanding": 1,
+  "excess": 0,
+  "all_photographed": true,
+  "clear_labels": []
+}

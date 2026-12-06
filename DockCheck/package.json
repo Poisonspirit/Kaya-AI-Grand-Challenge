@@ -1,0 +1,10 @@
+{
+  "name": "dockcheck",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {"node": ">=20"},
+  "dependencies": {
+    "@tesseract.js-data/eng": "1.0.0",
+    "tesseract.js": "6.0.1"
+  }
+}

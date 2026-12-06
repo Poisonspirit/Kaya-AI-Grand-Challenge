@@ -1,0 +1,23 @@
+{
+  "status": "verified",
+  "codes": [
+    "verified_package"
+  ],
+  "sku": "MT-381",
+  "verify": 1,
+  "outstanding": 1,
+  "excess": 0,
+  "all_photographed": true,
+  "clear_labels": [
+    [
+      "label-01.jpg",
+      "MT-381",
+      "CT291-02"
+    ],
+    [
+      "label-02.jpg",
+      "MT-381",
+      "CT291-02"
+    ]
+  ]
+}

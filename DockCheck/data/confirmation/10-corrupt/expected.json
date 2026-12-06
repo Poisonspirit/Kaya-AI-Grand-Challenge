@@ -1,0 +1,12 @@
+{
+  "status": "review",
+  "codes": [
+    "invalid_photo"
+  ],
+  "sku": "MT-389",
+  "verify": 0,
+  "outstanding": 1,
+  "excess": 0,
+  "all_photographed": true,
+  "clear_labels": []
+}

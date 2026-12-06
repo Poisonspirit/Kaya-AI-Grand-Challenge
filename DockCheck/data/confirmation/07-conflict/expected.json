@@ -1,0 +1,23 @@
+{
+  "status": "review",
+  "codes": [
+    "conflicting_package"
+  ],
+  "sku": "MT-386",
+  "verify": 0,
+  "outstanding": 1,
+  "excess": 0,
+  "all_photographed": true,
+  "clear_labels": [
+    [
+      "label-01.jpg",
+      "MT-386",
+      "CT296-01"
+    ],
+    [
+      "label-02.jpg",
+      "RX-686",
+      "CT296-01"
+    ]
+  ]
+}

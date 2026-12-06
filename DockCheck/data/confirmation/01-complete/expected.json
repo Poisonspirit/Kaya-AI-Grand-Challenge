@@ -1,0 +1,18 @@
+{
+  "status": "verified",
+  "codes": [
+    "verified_package"
+  ],
+  "sku": "MT-380",
+  "verify": 1,
+  "outstanding": 0,
+  "excess": 0,
+  "all_photographed": true,
+  "clear_labels": [
+    [
+      "label-01.jpg",
+      "MT-380",
+      "CT290-01"
+    ]
+  ]
+}

@@ -1,0 +1,294 @@
+{
+  "group": "confirmation",
+  "cases": [
+    {
+      "case": "01-complete",
+      "status": "verified",
+      "expected_status": "verified",
+      "pass": true,
+      "evidence": true,
+      "findings": [
+        "verified_package"
+      ],
+      "verified": 1,
+      "clear_labels_correct": 1,
+      "clear_labels_total": 1
+    },
+    {
+      "case": "02-split",
+      "status": "verified",
+      "expected_status": "verified",
+      "pass": true,
+      "evidence": true,
+      "findings": [
+        "verified_package"
+      ],
+      "verified": 1,
+      "clear_labels_correct": 2,
+      "clear_labels_total": 2
+    },
+    {
+      "case": "03-manual",
+      "status": "review",
+      "expected_status": "review",
+      "pass": true,
+      "evidence": true,
+      "findings": [
+        "missing_or_ambiguous_label"
+      ],
+      "verified": 0,
+      "clear_labels_correct": 0,
+      "clear_labels_total": 0
+    },
+    {
+      "case": "04-excess",
+      "status": "review",
+      "expected_status": "review",
+      "pass": true,
+      "evidence": true,
+      "findings": [
+        "excess_quantity",
+        "verified_package"
+      ],
+      "verified": 2,
+      "clear_labels_correct": 2,
+      "clear_labels_total": 2
+    },
+    {
+      "case": "05-unexpected",
+      "status": "review",
+      "expected_status": "review",
+      "pass": true,
+      "evidence": true,
+      "findings": [
+        "unexpected_sku"
+      ],
+      "verified": 0,
+      "clear_labels_correct": 1,
+      "clear_labels_total": 1
+    },
+    {
+      "case": "06-prior",
+      "status": "review",
+      "expected_status": "review",
+      "pass": true,
+      "evidence": true,
+      "findings": [
+        "previously_received"
+      ],
+      "verified": 0,
+      "clear_labels_correct": 1,
+      "clear_labels_total": 1
+    },
+    {
+      "case": "07-conflict",
+      "status": "review",
+      "expected_status": "review",
+      "pass": true,
+      "evidence": true,
+      "findings": [
+        "conflicting_package"
+      ],
+      "verified": 0,
+      "clear_labels_correct": 2,
+      "clear_labels_total": 2
+    },
+    {
+      "case": "08-partial",
+      "status": "review",
+      "expected_status": "review",
+      "pass": true,
+      "evidence": true,
+      "findings": [
+        "confirm_coverage",
+        "verified_package"
+      ],
+      "verified": 1,
+      "clear_labels_correct": 1,
+      "clear_labels_total": 1
+    },
+    {
+      "case": "09-invalid",
+      "status": "input_error",
+      "expected_status": "input_error",
+      "pass": true,
+      "evidence": true,
+      "findings": [
+        "inconsistent_records"
+      ],
+      "verified": null,
+      "clear_labels_correct": 0,
+      "clear_labels_total": 0
+    },
+    {
+      "case": "10-corrupt",
+      "status": "review",
+      "expected_status": "review",
+      "pass": true,
+      "evidence": true,
+      "findings": [
+        "invalid_photo"
+      ],
+      "verified": 0,
+      "clear_labels_correct": 0,
+      "clear_labels_total": 0
+    },
+    {
+      "case": "11-complete",
+      "status": "verified",
+      "expected_status": "verified",
+      "pass": true,
+      "evidence": true,
+      "findings": [
+        "verified_package"
+      ],
+      "verified": 1,
+      "clear_labels_correct": 1,
+      "clear_labels_total": 1
+    },
+    {
+      "case": "12-split",
+      "status": "verified",
+      "expected_status": "verified",
+      "pass": true,
+      "evidence": true,
+      "findings": [
+        "verified_package"
+      ],
+      "verified": 1,
+      "clear_labels_correct": 2,
+      "clear_labels_total": 2
+    },
+    {
+      "case": "13-manual",
+      "status": "review",
+      "expected_status": "review",
+      "pass": true,
+      "evidence": true,
+      "findings": [
+        "missing_or_ambiguous_label"
+      ],
+      "verified": 0,
+      "clear_labels_correct": 0,
+      "clear_labels_total": 0
+    },
+    {
+      "case": "14-excess",
+      "status": "review",
+      "expected_status": "review",
+      "pass": true,
+      "evidence": true,
+      "findings": [
+        "excess_quantity",
+        "verified_package"
+      ],
+      "verified": 2,
+      "clear_labels_correct": 2,
+      "clear_labels_total": 2
+    },
+    {
+      "case": "15-unexpected",
+      "status": "review",
+      "expected_status": "review",
+      "pass": true,
+      "evidence": true,
+      "findings": [
+        "unexpected_sku"
+      ],
+      "verified": 0,
+      "clear_labels_correct": 1,
+      "clear_labels_total": 1
+    },
+    {
+      "case": "16-prior",
+      "status": "review",
+      "expected_status": "review",
+      "pass": true,
+      "evidence": true,
+      "findings": [
+        "previously_received"
+      ],
+      "verified": 0,
+      "clear_labels_correct": 1,
+      "clear_labels_total": 1
+    },
+    {
+      "case": "17-conflict",
+      "status": "review",
+      "expected_status": "review",
+      "pass": true,
+      "evidence": true,
+      "findings": [
+        "conflicting_package"
+      ],
+      "verified": 0,
+      "clear_labels_correct": 2,
+      "clear_labels_total": 2
+    },
+    {
+      "case": "18-partial",
+      "status": "review",
+      "expected_status": "review",
+      "pass": true,
+      "evidence": true,
+      "findings": [
+        "confirm_coverage",
+        "verified_package"
+      ],
+      "verified": 1,
+      "clear_labels_correct": 1,
+      "clear_labels_total": 1
+    },
+    {
+      "case": "19-invalid",
+      "status": "input_error",
+      "expected_status": "input_error",
+      "pass": true,
+      "evidence": true,
+      "findings": [
+        "inconsistent_records"
+      ],
+      "verified": null,
+      "clear_labels_correct": 0,
+      "clear_labels_total": 0
+    },
+    {
+      "case": "20-corrupt",
+      "status": "review",
+      "expected_status": "review",
+      "pass": true,
+      "evidence": true,
+      "findings": [
+        "invalid_photo"
+      ],
+      "verified": 0,
+      "clear_labels_correct": 0,
+      "clear_labels_total": 0
+    }
+  ],
+  "clear_labels_correct": 20,
+  "clear_labels_total": 20,
+  "passes": 20,
+  "total": 20,
+  "unresolved_referred": 14,
+  "unresolved_total": 14,
+  "benchmark": {
+    "platform": "macOS-27.3-arm64-arm-64bit",
+    "python": "3.12.15",
+    "ocr_model": "Tesseract.js 6 / English 4.0.0 best_int",
+    "threshold": 85.0,
+    "runs_seconds": [
+      0.573,
+      0.556,
+      0.571,
+      0.56,
+      0.565
+    ],
+    "median_seconds": 0.565,
+    "range_seconds": [
+      0.556,
+      0.573
+    ],
+    "api_cost_usd": 0
+  }
+}
